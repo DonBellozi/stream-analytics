@@ -104,23 +104,6 @@ kubectl --context stream-lab -n stream-lab exec deployment/stream-redis-master -
 
 Сравните медианы p95 по сериям A/B. Формула выигрыша – `100 × (p95_bypass – p95_hit) / p95_bypass`. Укажите долю HIT и фактический знак разницы. Для малого отчета Redis может увеличить p95. Для pprof во время активного теста используйте `kubectl --context stream-lab -n stream-lab port-forward deployment/stream 16060:6060`, затем `go tool pprof -top http://127.0.0.1:16060/debug/pprof/profile?seconds=30`.
 
-### Кадры для сдачи
-
-| № | Что должно быть видно |
-| --- | --- |
-| 1 | Версия Go, `go test -v` и метрики классификации |
-| 2 | Сборка Docker и `docker image inspect` с размером |
-| 3 | `minikube status -p stream-lab`, `kubectl get nodes` |
-| 4 | `kubectl -n stream-lab get 'deploy,pods,ingress,hpa'` |
-| 5 | Ingress, ответы /analyze и /metrics |
-| 6 | Redis, `CONFIG GET maxmemory-policy` и X-Cache HIT |
-| 7 | Prometheus Targets, все текущие pod имеют UP |
-| 8 | Grafana HTTP, RPS и p95 |
-| 9 | Grafana Аналитика и активный alert |
-| 10 | Grafana HPA, рост числа реплик |
-| 11 | Результаты k6 при 500 и 1100 RPS с p95 |
-| 12 | Вывод pprof и сравнение HIT/BYPASS |
-
 Обычная локальная среда использует `minikube start` и `minikube image load`. В Killercoda после входа используйте готовый кластер и загрузите образ в доступный из него реестр. Замените в Deployment имя образа, исключите параметры `--context stream-lab` и `--kube-context stream-lab`, проверьте наличие Metrics Server и выполните те же установки Helm. Для доступа к интерфейсам используйте встроенный прокси лаборатории. Тестовая среда Killercoda требует входа и в этом прогоне не использовалась.
 
 ## Git
