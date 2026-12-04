@@ -1,0 +1,17 @@
+persistence:
+  enabled: false
+datasources:
+  datasources.yaml:
+    apiVersion: 1
+    datasources:
+      - name: Prometheus
+        uid: stream-prom
+        type: prometheus
+        access: proxy
+        url: http://stream-prom-prometheus-server
+        isDefault: true
+sidecar:
+  dashboards:
+    enabled: true
+    label: grafana_dashboard
+    labelValue: "1"

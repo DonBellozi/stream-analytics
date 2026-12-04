@@ -1,0 +1,16 @@
+{
+  "duration_target_s": 30,
+  "elapsed_s": 29.9995969,
+  "errors": 0,
+  "http_200": 33000,
+  "ok_fraction": 1,
+  "ok_rps": 1100.0147805319343,
+  "p50_ms": 0,
+  "p95_ms": 0,
+  "p99_ms": 0,
+  "rate_target": 1100,
+  "scheduled": 33000,
+  "skipped": 0,
+  "start_utc": "2026-11-30T08:37:28.9679898Z",
+  "transport": "HTTP/1.1 over net.Pipe"
+}

@@ -1,0 +1,8 @@
+YAML parsed: ConfigMap
+YAML parsed: Deployment
+YAML parsed: HorizontalPodAutoscaler
+YAML parsed: Ingress
+YAML parsed: Service
+YAML parsed: redis-values.yaml
+YAML parsed: prometheus-values.yaml
+YAML parsed: grafana-values.yaml

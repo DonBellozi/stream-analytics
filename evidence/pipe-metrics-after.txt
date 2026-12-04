@@ -1,0 +1,21 @@
+# TYPE stream_requests_total counter
+stream_requests_total{outcome="ok"} 183000
+stream_requests_total{outcome="error"} 0
+# TYPE stream_anomalies_total counter
+stream_anomalies_total 1887
+# TYPE stream_cache_requests_total counter
+stream_cache_requests_total{outcome="hit"} 0
+stream_cache_requests_total{outcome="miss"} 0
+# TYPE stream_request_duration_seconds histogram
+stream_request_duration_seconds_bucket{le="0.001"} 182963
+stream_request_duration_seconds_bucket{le="0.005"} 183000
+stream_request_duration_seconds_bucket{le="0.01"} 183000
+stream_request_duration_seconds_bucket{le="0.025"} 183000
+stream_request_duration_seconds_bucket{le="0.05"} 183000
+stream_request_duration_seconds_bucket{le="0.1"} 183000
+stream_request_duration_seconds_bucket{le="0.25"} 183000
+stream_request_duration_seconds_bucket{le="0.5"} 183000
+stream_request_duration_seconds_bucket{le="1"} 183000
+stream_request_duration_seconds_bucket{le="+Inf"} 183000
+stream_request_duration_seconds_sum 0.3800273000000001
+stream_request_duration_seconds_count 183000

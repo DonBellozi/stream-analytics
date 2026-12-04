@@ -1,0 +1,116 @@
+{
+  "uid": "stream-analytics",
+  "title": "Аналитика / Redis",
+  "tags": [
+    "stream-lab"
+  ],
+  "timezone": "browser",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "10s",
+  "time": {
+    "from": "now-15m",
+    "to": "now"
+  },
+  "panels": [
+    {
+      "id": 1,
+      "type": "timeseries",
+      "title": "Аномалии за минуту",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "stream-prom"
+      },
+      "gridPos": {
+        "h": 8,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "decimals": 2
+        },
+        "overrides": []
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum(increase(stream_anomalies_total[1m]))",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "stream-prom"
+          },
+          "legendFormat": "Аномалии за минуту"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "Доля аномалий",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "stream-prom"
+      },
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 0,
+        "y": 8
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent",
+          "decimals": 2
+        },
+        "overrides": []
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "100 * sum(rate(stream_anomalies_total[1m])) / clamp_min(sum(rate(stream_requests_total{outcome=\"ok\"}[1m])), 0.000001)",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "stream-prom"
+          },
+          "legendFormat": "{{outcome}}"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "Чтения отчета из Redis",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "stream-prom"
+      },
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 12,
+        "y": 8
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "reqps",
+          "decimals": 2
+        },
+        "overrides": []
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum by (outcome)(rate(stream_cache_requests_total[1m]))",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "stream-prom"
+          },
+          "legendFormat": "{{outcome}}"
+        }
+      ]
+    }
+  ]
+}

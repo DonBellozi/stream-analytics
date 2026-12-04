@@ -1,0 +1,125 @@
+{
+  "uid": "stream-scaling",
+  "title": "Kubernetes / HPA",
+  "tags": [
+    "stream-lab"
+  ],
+  "timezone": "browser",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "10s",
+  "time": {
+    "from": "now-15m",
+    "to": "now"
+  },
+  "panels": [
+    {
+      "id": 1,
+      "type": "timeseries",
+      "title": "Текущие и желаемые реплики",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "stream-prom"
+      },
+      "gridPos": {
+        "h": 8,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "decimals": 2
+        },
+        "overrides": []
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "kube_horizontalpodautoscaler_status_current_replicas{namespace=\"stream-lab\",horizontalpodautoscaler=\"stream\"}",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "stream-prom"
+          },
+          "legendFormat": "Текущие"
+        },
+        {
+          "refId": "B",
+          "expr": "kube_horizontalpodautoscaler_status_desired_replicas{namespace=\"stream-lab\",horizontalpodautoscaler=\"stream\"}",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "stream-prom"
+          },
+          "legendFormat": "Желаемые"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "Доступные реплики Deployment",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "stream-prom"
+      },
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 0,
+        "y": 8
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "decimals": 2
+        },
+        "overrides": []
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "kube_deployment_status_replicas_available{namespace=\"stream-lab\",deployment=\"stream\"}",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "stream-prom"
+          },
+          "legendFormat": "Доступные реплики Deployment"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "Точки сбора Prometheus",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "stream-prom"
+      },
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 12,
+        "y": 8
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "decimals": 2
+        },
+        "overrides": []
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum(up{job=\"stream\"})",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "stream-prom"
+          },
+          "legendFormat": "Точки сбора Prometheus"
+        }
+      ]
+    }
+  ]
+}

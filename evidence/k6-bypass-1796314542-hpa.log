@@ -1,0 +1,12 @@
+2026-12-03T16:15:42.6337429+00:00
+NAME     REFERENCE           TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 10%/70%   2         5         2          26m
+2026-12-03T16:15:52.7920833+00:00
+NAME     REFERENCE           TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 10%/70%   2         5         2          27m
+2026-12-03T16:16:02.9187403+00:00
+NAME     REFERENCE           TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 10%/70%   2         5         2          27m
+2026-12-03T16:16:13.0443745+00:00
+NAME     REFERENCE           TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 10%/70%   2         5         2          27m

@@ -1,0 +1,26 @@
+fullnameOverride: stream-redis
+architecture: standalone
+auth:
+  enabled: false
+global:
+  security:
+    allowInsecureImages: true
+image:
+  registry: docker.io
+  repository: bitnamilegacy/redis
+  tag: 8.2.1-debian-12-r0
+master:
+  kind: Deployment
+  persistence:
+    enabled: false
+  resources:
+    requests:
+      cpu: 20m
+      memory: 48Mi
+    limits:
+      memory: 160Mi
+commonConfiguration: |-
+  appendonly no
+  save ""
+  maxmemory 64mb
+  maxmemory-policy allkeys-lru

@@ -1,0 +1,40 @@
+server:
+  persistentVolume:
+    enabled: false
+  global:
+    scrape_interval: 10s
+    evaluation_interval: 10s
+alertmanager:
+  enabled: true
+  persistence:
+    enabled: false
+prometheus-node-exporter:
+  enabled: false
+prometheus-pushgateway:
+  enabled: false
+kube-state-metrics:
+  enabled: true
+extraScrapeConfigs: |
+  - job_name: stream
+    kubernetes_sd_configs:
+      - role: pod
+        namespaces:
+          names: [stream-lab]
+    relabel_configs:
+      - source_labels: [__meta_kubernetes_pod_label_app, __meta_kubernetes_pod_container_port_name, __meta_kubernetes_pod_phase]
+        action: keep
+        regex: stream;http;Running
+      - source_labels: [__meta_kubernetes_pod_name]
+        target_label: pod
+serverFiles:
+  alerting_rules.yml:
+    groups:
+      - name: stream
+        rules:
+          - alert: StreamAnomalyBurst
+            expr: sum(increase(stream_anomalies_total[1m])) > 5
+            for: 20s
+            labels:
+              severity: warning
+            annotations:
+              summary: "More than five anomalies per minute"

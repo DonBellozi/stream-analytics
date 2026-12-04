@@ -1,0 +1,21 @@
+File: stream
+Build ID: c565b3ac9670129dab4ee47a18b41d9a77916120
+Type: cpu
+Time: 2026-12-03 19:47:08 MSK
+Duration: 30s, Total samples = 2.34s ( 7.80%)
+Showing nodes accounting for 1.46s, 62.39% of 2.34s total
+Dropped 141 nodes (cum <= 0.01s)
+Showing top 12 nodes out of 158
+      flat  flat%   sum%        cum   cum%
+     0.61s 26.07% 26.07%      0.61s 26.07%  internal/runtime/syscall/linux.Syscall6
+     0.59s 25.21% 51.28%      0.59s 25.21%  runtime.futex
+     0.04s  1.71% 52.99%      0.44s 18.80%  runtime.findRunnable
+     0.04s  1.71% 54.70%      0.04s  1.71%  runtime.usleep
+     0.04s  1.71% 56.41%      0.04s  1.71%  runtime.write1
+     0.02s  0.85% 57.26%      0.03s  1.28%  context.(*cancelCtx).Done
+     0.02s  0.85% 58.12%      0.02s  0.85%  context.(*valueCtx).Deadline
+     0.02s  0.85% 58.97%      0.02s  0.85%  internal/runtime/maps.memHashAES
+     0.02s  0.85% 59.83%      0.46s 19.66%  main.(*app).ingest
+     0.02s  0.85% 60.68%      0.02s  0.85%  net/http.Header.writeSubset
+     0.02s  0.85% 61.54%      0.02s  0.85%  runtime.interhash
+     0.02s  0.85% 62.39%      0.02s  0.85%  runtime.lock2

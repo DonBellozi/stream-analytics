@@ -1,0 +1,17 @@
+=== RUN   TestWindowAndStrictThreshold
+--- PASS: TestWindowAndStrictThreshold (0.00s)
+=== RUN   TestFlatWindow
+--- PASS: TestFlatWindow (0.00s)
+=== RUN   TestSynthetic
+    analytics_test.go:76: TP=60 TN=4853 FP=37 FN=0 accuracy=0.9925 FPR=0.0076 recall=1.0000 forecast_10pct=4890/4890 (1.0000) MAPE=0.0317
+--- PASS: TestSynthetic (0.00s)
+=== RUN   TestHTTP
+--- PASS: TestHTTP (0.00s)
+=== RUN   TestOfflineLoad
+    offline_test.go:87: opt-in HTTP/1.1 in-process load, without TCP
+--- SKIP: TestOfflineLoad (0.00s)
+=== RUN   TestRedisReplies
+--- PASS: TestRedisReplies (0.00s)
+PASS
+ok  	simple-service	0.541s
+?   	simple-service/cmd/load	[no test files]

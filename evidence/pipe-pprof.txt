@@ -1,0 +1,21 @@
+File: simple-service.test.exe
+Build ID: C:\Users\belikov\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{ee0df075-2bba-48f8-87c5-2ba84c5c5381}\Temp\go-build2277082398\b001\simple-service.test.exe2026-11-30 11:37:28.4480975 +0300 MSK
+Type: cpu
+Time: 2026-11-30 11:37:28 MSK
+Duration: 30s, Total samples = 15440ms (51.47%)
+Showing nodes accounting for 4050ms, 26.23% of 15440ms total
+Dropped 429 nodes (cum <= 77.20ms)
+Showing top 12 nodes out of 188
+      flat  flat%   sum%        cum   cum%
+     980ms  6.35%  6.35%      980ms  6.35%  runtime.semawakeup
+     410ms  2.66%  9.00%      420ms  2.72%  runtime.mallocgcSmallScanNoHeaderSC2
+     370ms  2.40% 11.40%      370ms  2.40%  runtime.memmove
+     310ms  2.01% 13.41%      310ms  2.01%  runtime.nextFreeFast (inline)
+     300ms  1.94% 15.35%      360ms  2.33%  runtime.mallocgcSmallScanNoHeaderSC6
+     270ms  1.75% 17.10%     2540ms 16.45%  runtime.mallocgc
+     270ms  1.75% 18.85%      310ms  2.01%  runtime.mallocgcSmallNoScanSC4
+     250ms  1.62% 20.47%      320ms  2.07%  runtime.mallocgcSmallScanNoHeaderSC5
+     250ms  1.62% 22.09%      570ms  3.69%  strconv.appendQuotedWith
+     220ms  1.42% 23.51%     1330ms  8.61%  fmt.(*pp).printArg
+     210ms  1.36% 24.87%      220ms  1.42%  runtime.(*mspan).writeHeapBitsSmall
+     210ms  1.36% 26.23%      270ms  1.75%  runtime.lock2

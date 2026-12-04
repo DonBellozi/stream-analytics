@@ -1,0 +1,96 @@
+2026-12-03T15:59:05.8344529+00:00
+NAME     REFERENCE           TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 10%/70%   2         5         2          10m
+2026-12-03T15:59:16.0675707+00:00
+NAME     REFERENCE           TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 10%/70%   2         5         2          10m
+2026-12-03T15:59:26.3199458+00:00
+NAME     REFERENCE           TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 10%/70%   2         5         2          10m
+2026-12-03T15:59:36.4473318+00:00
+NAME     REFERENCE           TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 10%/70%   2         5         2          10m
+2026-12-03T15:59:46.5828523+00:00
+NAME     REFERENCE           TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 10%/70%   2         5         2          10m
+2026-12-03T15:59:56.8497727+00:00
+NAME     REFERENCE           TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 10%/70%   2         5         2          11m
+2026-12-03T16:00:06.9984338+00:00
+NAME     REFERENCE           TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 10%/70%   2         5         2          11m
+2026-12-03T16:00:17.1262883+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 515%/70%   2         5         2          11m
+2026-12-03T16:00:27.2502513+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 515%/70%   2         5         4          11m
+2026-12-03T16:00:37.3789792+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 515%/70%   2         5         4          11m
+2026-12-03T16:00:47.4984748+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 515%/70%   2         5         4          11m
+2026-12-03T16:00:57.6208753+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 515%/70%   2         5         4          12m
+2026-12-03T16:01:07.7437186+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 515%/70%   2         5         4          12m
+2026-12-03T16:01:17.8599226+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 730%/70%   2         5         4          12m
+2026-12-03T16:01:27.9932733+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 730%/70%   2         5         5          12m
+2026-12-03T16:01:38.1094648+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 730%/70%   2         5         5          12m
+2026-12-03T16:01:48.2358857+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 730%/70%   2         5         5          12m
+2026-12-03T16:01:58.3616349+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 730%/70%   2         5         5          13m
+2026-12-03T16:02:08.4895461+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 730%/70%   2         5         5          13m
+2026-12-03T16:02:18.6104544+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 296%/70%   2         5         5          13m
+2026-12-03T16:02:28.7403652+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 296%/70%   2         5         5          13m
+2026-12-03T16:02:38.8778780+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 296%/70%   2         5         5          13m
+2026-12-03T16:02:49.0181509+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 296%/70%   2         5         5          14m
+2026-12-03T16:02:59.1563812+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 296%/70%   2         5         5          14m
+2026-12-03T16:03:09.2899643+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 296%/70%   2         5         5          14m
+2026-12-03T16:03:19.4216228+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 306%/70%   2         5         5          14m
+2026-12-03T16:03:29.5445407+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 306%/70%   2         5         5          14m
+2026-12-03T16:03:39.6655113+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 306%/70%   2         5         5          14m
+2026-12-03T16:03:49.7977389+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 306%/70%   2         5         5          15m
+2026-12-03T16:03:59.9284521+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 306%/70%   2         5         5          15m
+2026-12-03T16:04:10.0527394+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 306%/70%   2         5         5          15m
+2026-12-03T16:04:20.1832827+00:00
+NAME     REFERENCE           TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 298%/70%   2         5         5          15m
