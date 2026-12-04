@@ -105,7 +105,3 @@ kubectl --context stream-lab -n stream-lab exec deployment/stream-redis-master -
 Сравните медианы p95 по сериям A/B. Формула выигрыша – `100 × (p95_bypass – p95_hit) / p95_bypass`. Укажите долю HIT и фактический знак разницы. Для малого отчета Redis может увеличить p95. Для pprof во время активного теста используйте `kubectl --context stream-lab -n stream-lab port-forward deployment/stream 16060:6060`, затем `go tool pprof -top http://127.0.0.1:16060/debug/pprof/profile?seconds=30`.
 
 Обычная локальная среда использует `minikube start` и `minikube image load`. В Killercoda после входа используйте готовый кластер и загрузите образ в доступный из него реестр. Замените в Deployment имя образа, исключите параметры `--context stream-lab` и `--kube-context stream-lab`, проверьте наличие Metrics Server и выполните те же установки Helm. Для доступа к интерфейсам используйте встроенный прокси лаборатории. Тестовая среда Killercoda требует входа и в этом прогоне не использовалась.
-
-## Git
-
-Репозиторий содержит исходники без логов и бинарников. До публикации создайте пустой репозиторий в выбранном Git-хостинге и добавьте его адрес как `origin`. Загрузите ветку `main`, проверьте доступность ссылки для проверяющего и добавьте ее в отчет. Git bundle из комплекта можно открыть через `git clone stream-analytics.bundle stream-analytics`.
